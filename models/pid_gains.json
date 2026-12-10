@@ -1,0 +1,16 @@
+{
+  "Kp": 3.073278293369969,
+  "Ti": 0.6654421452206559,
+  "Td": 0.00013853407716898913,
+  "b": 0.32821475801084943,
+  "N": 10.0,
+  "sp_ramp": null,
+  "tuning": {
+    "method": "differential evolution: min IAE + 0.02*TV(Tc) on nonlinear plant s.t. linear closed-loop stability and Ms <= Ms_max",
+    "Ms_max": 2.0,
+    "Ms": 1.9760961072525938,
+    "max_closed_loop_pole_radius": 0.9483637468835142,
+    "cost": 16.109702738998465,
+    "wall_time_s": 83.02155303955078
+  }
+}
